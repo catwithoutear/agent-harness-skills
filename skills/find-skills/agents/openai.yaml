@@ -1,0 +1,6 @@
+interface:
+  display_name: "Find Skills"
+  short_description: "Discover, compare, or install skills for a capability"
+  default_prompt: "Use $find-skills to discover, compare, or install skills."
+policy:
+  allow_implicit_invocation: false

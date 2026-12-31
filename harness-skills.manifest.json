@@ -1,0 +1,321 @@
+{
+  "name": "@catwithoutear/agent-harness-skills",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "id": "agent-browser",
+      "runtimeName": "agent-browser",
+      "source": "skills/agent-browser",
+      "description": "Use when automating browser interactions, snapshots, screenshots, forms, login flows, web app checks, or page data extraction with agent-browser CLI.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "api-documentation-generator",
+      "runtimeName": "api-documentation-generator",
+      "source": "skills/api-documentation-generator",
+      "description": "Use when generating or refreshing API documentation from code, including endpoints, parameters, examples, auth, errors, and usage guidance.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "archify",
+      "runtimeName": "archify",
+      "source": "skills/archify",
+      "description": "Use when creating polished, validated architecture, workflow, sequence, data-flow, or lifecycle/state diagrams as explorable standalone HTML, or when converting pasted Mermaid input or repository evidence into such an artifact.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "architecture-diagram",
+      "runtimeName": "architecture-diagram",
+      "source": "skills/architecture-diagram",
+      "description": "Use when creating standalone dark-themed HTML/SVG architecture, cloud, infrastructure, service-mesh, or deployment diagrams.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "context7-auto-research",
+      "runtimeName": "context7-auto-research",
+      "source": "skills/context7-auto-research",
+      "description": "Use when fetching current library or framework documentation through Context7-style research before answering API or setup questions.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "cpp-good-taste",
+      "runtimeName": "cpp-good-taste",
+      "source": "skills/cpp-good-taste",
+      "description": "Use when reviewing C++ design taste, data shape, ownership, lifetime, API boundaries, error model, dependencies, and maintainability.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "defuddle",
+      "runtimeName": "defuddle",
+      "source": "skills/defuddle",
+      "description": "Use when extracting clean Markdown or metadata from web pages with Defuddle CLI to reduce clutter before reading or analysis.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "environment-profile-vault",
+      "runtimeName": "environment-profile-vault",
+      "source": "skills/environment-profile-vault",
+      "description": "Use when local environment credentials must be saved with a purpose, listed or selected for a task, updated, deleted, or injected into an automation command.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "find-skills",
+      "runtimeName": "find-skills",
+      "source": "skills/find-skills",
+      "description": "Use when the user wants to discover, compare, or install skills for a capability that may already exist.",
+      "enabledByDefault": false,
+      "audience": "user",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "glab",
+      "runtimeName": "glab",
+      "source": "skills/glab",
+      "description": "Use when interacting with GitLab resources through glab, including merge requests, issues, CI pipelines, repos, and API operations.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "glab-mr-description",
+      "runtimeName": "glab-mr-description",
+      "source": "skills/glab-mr-description",
+      "description": "Use when drafting, simplifying, or updating a GitLab MR description from its changes, actual test evidence, shared-library impact, and stacked MR relationships.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "glab-mr-discuss",
+      "runtimeName": "glab-mr-discuss",
+      "source": "skills/glab-mr-discuss",
+      "description": "Use when posting GitLab MR discussions, inline diff notes, multi-line comments, or suggestion blocks through glab API.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "markitdown",
+      "runtimeName": "markitdown",
+      "source": "skills/markitdown",
+      "description": "Use when converting office files, PDFs, images, audio, archives, HTML, CSV, JSON, XML, or URLs into Markdown with MarkItDown.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "mermaid-diagrams",
+      "runtimeName": "mermaid-diagrams",
+      "source": "skills/mermaid-diagrams",
+      "description": "Use when creating, editing, or rendering Mermaid diagrams, including flowcharts, sequence, class, ERD, C4, state, Gantt, and SVG/ASCII output.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "obsidian-bases",
+      "runtimeName": "obsidian-bases",
+      "source": "skills/obsidian-bases",
+      "description": "Use when creating or editing Obsidian Bases files with views, filters, formulas, summaries, table views, or card views.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "obsidian-cli",
+      "runtimeName": "obsidian-cli",
+      "source": "skills/obsidian-cli",
+      "description": "Use when operating an Obsidian vault through CLI commands, including notes, tasks, search, properties, plugins, themes, and screenshots.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "obsidian-markdown",
+      "runtimeName": "obsidian-markdown",
+      "source": "skills/obsidian-markdown",
+      "description": "Use when writing or editing Obsidian-flavored Markdown with wikilinks, embeds, callouts, properties, tags, or vault links.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "pve-vm-operations",
+      "runtimeName": "pve-vm-operations",
+      "source": "skills/pve-vm-operations",
+      "description": "Use when listing, inspecting, creating, updating, deleting, or changing the power state of QEMU virtual machines through the Proxmox VE REST API.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "redmine",
+      "runtimeName": "redmine",
+      "source": "skills/redmine",
+      "description": "Use when querying or updating Redmine issues, wiki pages, time entries, custom fields, relations, attachments, or project trackers. Also triggers on 工单、缺陷、任务、bug、ticket、tracker, or issue.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "repomix-explorer",
+      "runtimeName": "repomix-explorer",
+      "source": "skills/repomix-explorer",
+      "description": "Use when exploring an unfamiliar local or remote GitHub repository at a high level with Repomix CLI (overview, pattern discovery, metrics). Do not use for targeted edits, single-symbol lookups, or local builds/tests.",
+      "enabledByDefault": false,
+      "audience": "model",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    },
+    {
+      "id": "teach",
+      "runtimeName": "teach",
+      "source": "skills/teach",
+      "description": "Use when the user asks to learn a topic through a persistent teaching workspace with missions, lessons, resources, and learning records.",
+      "enabledByDefault": false,
+      "audience": "user",
+      "clients": [
+        "codex",
+        "antigravity",
+        "dsh",
+        "pi",
+        "omp"
+      ]
+    }
+  ]
+}

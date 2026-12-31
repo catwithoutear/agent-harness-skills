@@ -1,0 +1,24 @@
+{
+  "name": "@catwithoutear/agent-harness-skills",
+  "version": "1.0.0",
+  "description": "Optional third-party and infrastructure skills pack for @catwithoutear/agent-harness-core.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/catwithoutear/agent-harness-skills.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "files": [
+    "harness-skills.manifest.json",
+    "skills/"
+  ]
+}
